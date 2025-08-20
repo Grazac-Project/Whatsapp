@@ -1,0 +1,19 @@
+{
+  "name": "whatsapphook",
+  "version": "1.0.0",
+  "description": "A whatsApp webhook",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olaxy13/whatsApp.git"
+  },
+  "author": "Oke Olamide",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/olaxy13/whatsApp/issues"
+  },
+  "homepage": "https://github.com/olaxy13/whatsApp#readme"
+}
